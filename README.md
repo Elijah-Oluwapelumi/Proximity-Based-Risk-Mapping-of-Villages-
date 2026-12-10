@@ -9,7 +9,7 @@ Understanding how these settlements are spatially connected to major transportat
 Saki West Local Government Area (LGA) is a border region located in Oyo State, southwestern Nigeria. It shares an international boundary with the Republic of Benin, making it an important area for cross-border interactions, trade, and security monitoring. The region serves as a corridor for both legal and illegal trade activities, with smuggling presenting a significant socio-economic and security challenge.
 The terrain of Saki West is characterised by undulating hills, dense vegetation, and river networks, including the Okpara River, which forms part of the natural boundary with the Republic of Benin. These geographical features, combined with a network of official and unofficial border crossings, influence the movement of people and goods and can make border surveillance and law enforcement challenging.
 
-<img width="5846" height="4134" alt="study_area" src="https://github.com/user-attachments/assets/25beca83-10a1-47f2-b4a3-c14a47a556e4" />
+ <img width="5846" height="3796" alt="study_area 2" src="https://github.com/user-attachments/assets/85877126-9e44-411c-8c84-cf2d765df229" />
 
 
 # Objectives
